@@ -19,6 +19,25 @@ Audio scenarios → participant responses → Whisper transcription → script r
 
 ## Key results
 
+![Intent accuracy across input representations](figures/intent_accuracy.svg)
+
+![Macro F1 across input representations](figures/macro_f1.svg)
+
+## Experimental pipeline diagram
+
+```mermaid
+flowchart LR
+ A[Spoken banking complaints] --> B[Whisper transcription]
+ B --> C[Urdu script]
+ B --> D[Roman Urdu]
+ C --> E[LLM triage]
+ D --> E
+ F[English Banking77 reference] --> E
+ E --> G[Intent and urgency evaluation]
+```
+
+### Accuracy summary
+
 | Model | Spoken Urdu intent accuracy | English reference accuracy |
 |---|---:|---:|
 | Claude | 78.6% | 95.3% |
