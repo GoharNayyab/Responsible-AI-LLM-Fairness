@@ -39,6 +39,20 @@ Exploratory analyses investigate lexical overlap and response length as potentia
 
 Gohar Nayyab, Ali Haider, Zainab Umar and Zain ul Abideen — LUMS.
 
-## Repository status
+## Repository contents
 
-Research materials are being curated for public release. This README summarizes the supplied research manuscript; the complete experimental artifacts are not yet uploaded.
+- [Main analysis notebook](AI630_Main_Analysis.ipynb)
+- [Exploratory analysis notebook](AI630_Exploratory_Analysis.ipynb)
+- [Evaluation prompt](prompts/triage_15_labels.txt)
+- [Aggregate results](results/intent_accuracy.csv)
+- [Methodology](methodology/README.md)
+- [Data access](data/README.md)
+
+## Setup
+
+```bash
+pip install -r requirements.txt
+jupyter notebook
+```
+
+The exploratory notebook includes Google Colab-specific upload utilities. Full reproduction requires the original restricted research inputs. Dependency versions are not pinned or execution-tested.
