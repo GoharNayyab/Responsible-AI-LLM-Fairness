@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+*.mp3
+*.wav
+*.m4a
+data/private/
